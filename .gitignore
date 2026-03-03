@@ -1,0 +1,18 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*~
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Uploads
+public/uploads/
+
+# Arquivos sensíveis
+src/Config/Database.php
+.env

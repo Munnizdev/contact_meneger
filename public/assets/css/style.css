@@ -1,0 +1,27 @@
+body {
+    background: #e3f2fd;
+}
+
+.title {
+    color: #0d47a1;
+    font-weight: bold;
+}
+
+.card {
+    background: #bbdefb;
+    border-radius: 10px;
+}
+
+.btn-primary {
+    background: #1565c0;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #0d47a1;
+}
+
+.list-group-item {
+    background: #e3f2fd;
+    border-left: 5px solid #1565c0;
+}
